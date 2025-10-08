@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GooseGooseStay</title>
+
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+            integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs"
+            crossorigin="anonymous"></script>
+
+    <!-- jQuery UI CSS Theme -->
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/themes/smoothness/jquery-ui.css"
+          integrity="sha384-IUy5/r9Ihkf8KKnMsd1BzkscCgiRNeS+JpJxqozy6rZVCGdsxhJ8an7uR6rtKqdG"
+          crossorigin="anonymous">
+
+    <!-- jQuery UI JavaScript -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/jquery-ui.min.js"
+            integrity="sha384-SStJQoPipVtHHnIgUfDI+jTAbSyU+HMbhwt2XRRNpLIRFg9VguopT6Y4+cdOlkqg"
+            crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="/images/logo.png" alt="Logo" id="logo">
+            <h1 id="searchEngineName">GooseGooseStay</h1>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="query" placeholder="Enter your search query..." autocomplete="off">
+            <div class="button-container">
+                <button id="searchBtn">Search</button>
+                <button id="timeBtn">Show Time</button>
+                <button id="luckyBtn">I'm Feeling Lucky</button>
+            </div>
+        </div>
+
+        <div id="searchResults"></div>
+        <div id="time" title="Current Time"></div>
+    </div>
+
+    <script src="js/site.js"></script></script>
+</body>
+</html>
